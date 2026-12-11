@@ -1,4 +1,5 @@
 import { useState } from 'react'
+import { Link } from 'react-router-dom'
 import '../styles/hero.css'
 import SocialIcon from '../components/ui/SocialIcon.jsx'
 import { socialLinks } from '../data/socialLinks.js'
@@ -14,6 +15,7 @@ function ArrowRight() {
 }
 
 const hoverPortraits = ['/images/hero-states/about.png', '/images/hero-states/projects.png', '/images/hero-states/connect.png']
+const specialtyTargets = ['about', 'projects', 'contact']
 
 function Hero() {
   const { language } = useLanguage()
@@ -37,12 +39,19 @@ function Hero() {
             aria-label={copy.specialtiesLabel}
           >
             {copy.specialties.map(({ title, description }, index) => (
-              <li key={title} tabIndex={0} onPointerEnter={() => setHoveredSpecialty(index)} onPointerLeave={() => setHoveredSpecialty(null)} onFocus={() => setHoveredSpecialty(index)} onBlur={() => setHoveredSpecialty(null)}>
-                <span className="hero-specialty-copy">
-                  <strong>{title}</strong>
-                  <span>{description}</span>
-                </span>
-                <ArrowRight />
+              <li key={title} onPointerEnter={() => setHoveredSpecialty(index)} onPointerLeave={() => setHoveredSpecialty(null)}>
+                <Link
+                  className="hero-specialty-link"
+                  to={`/#${specialtyTargets[index]}`}
+                  onFocus={() => setHoveredSpecialty(index)}
+                  onBlur={() => setHoveredSpecialty(null)}
+                >
+                  <span className="hero-specialty-copy">
+                    <strong>{title}</strong>
+                    <span>{description}</span>
+                  </span>
+                  <ArrowRight />
+                </Link>
               </li>
             ))}
           </ul>

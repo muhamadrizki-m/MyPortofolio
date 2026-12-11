@@ -1,7 +1,7 @@
 export const translations = {
   en: {
     pageTitle: 'Muhamad Rizki Maulana | Portfolio',
-    metaDescription: 'Muhamad Rizki Maulana is a web developer in Jakarta, Indonesia. Explore web projects, company systems, React, JavaScript, PHP, and Laravel.',
+    metaDescription: 'Full-stack developer portfolio of Muhamad Rizki Maulana in Jakarta, Indonesia. Explore web projects, company systems, React, JavaScript, PHP, and Laravel.',
     navigation: {
       home: 'Home',
       about: 'About',
@@ -12,7 +12,7 @@ export const translations = {
       open: 'Open navigation',
     },
     hero: {
-      title: 'WEB DEVELOPER',
+      title: 'FULL-STACK DEVELOPER',
       specialtiesLabel: 'Areas of work',
       socialLabel: 'Contact platforms',
       downloadCv: 'Download CV',
@@ -230,7 +230,7 @@ export const translations = {
   },
   id: {
     pageTitle: 'Muhamad Rizki Maulana | Portofolio',
-    metaDescription: 'Portofolio Muhamad Rizki Maulana, web developer di Jakarta. Lihat proyek aplikasi web, sistem perusahaan, React, JavaScript, PHP, dan Laravel.',
+    metaDescription: 'Portofolio full-stack developer Muhamad Rizki Maulana di Jakarta. Lihat proyek aplikasi web, sistem perusahaan, React, JavaScript, PHP, dan Laravel.',
     navigation: {
       home: 'Beranda',
       about: 'Tentang',
@@ -241,7 +241,7 @@ export const translations = {
       open: 'Buka navigasi',
     },
     hero: {
-      title: 'PENGEMBANG WEB',
+      title: 'FULL-STACK DEVELOPER',
       specialtiesLabel: 'Area pengembangan',
       socialLabel: 'Platform kontak',
       downloadCv: 'Unduh CV',

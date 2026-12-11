@@ -57,13 +57,18 @@
 }
 
 .hero-specialties li {
-  display: flex;
   min-width: min(440px, 43vw);
+  letter-spacing: -0.02em;
+  cursor: pointer;
+}
+
+.hero-specialty-link {
+  display: flex;
   align-items: center;
   justify-content: space-between;
   gap: 20px;
-  letter-spacing: -0.02em;
-  cursor: pointer;
+  color: inherit;
+  text-decoration: none;
 }
 
 .hero-specialty-copy {
@@ -93,16 +98,16 @@
 }
 
 .hero-specialties li:hover svg,
-.hero-specialties li:focus-visible svg {
+.hero-specialties a:focus-visible svg {
   transform: translate(4px, -4px) rotate(-45deg);
 }
 
 .hero-specialties li:hover strong,
-.hero-specialties li:focus-visible strong {
+.hero-specialties a:focus-visible strong {
   color: var(--accent);
 }
 
-.hero-specialties li:focus-visible {
+.hero-specialties a:focus-visible {
   outline: 2px solid color-mix(in srgb, var(--accent) 55%, transparent);
   outline-offset: 6px;
   border-radius: 4px;
