@@ -1,0 +1,133 @@
+.site-navbar {
+  position: fixed;
+  z-index: 20;
+  top: 0;
+  left: 0;
+  display: flex;
+  width: 100%;
+  min-height: 72px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  padding: 10px clamp(24px, 4vw, 74px);
+  background: #fff;
+  box-shadow: 0 7px 24px rgb(0 0 0 / 0.055);
+  opacity: 0;
+  transform: translateY(-105%);
+  visibility: hidden;
+  pointer-events: none;
+  transition: transform 420ms cubic-bezier(0.2, 0.8, 0.2, 1),
+    opacity 220ms ease;
+}
+
+.site-navbar.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+  visibility: visible;
+  pointer-events: auto;
+  transition: transform 520ms cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 260ms ease;
+}
+
+.site-navbar-links {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: clamp(20px, 3vw, 48px);
+  margin-left: auto;
+  transition: opacity 220ms ease, transform 320ms cubic-bezier(0.2, 0.8, 0.2, 1);
+}
+
+.site-navbar-links a {
+  color: #141414;
+  font-size: clamp(15px, 1.3vw, 19px);
+  font-weight: 450;
+  text-decoration: none;
+  transition: color 180ms ease;
+}
+
+.site-navbar-links a:hover,
+.site-navbar-links a:focus-visible {
+  color: var(--portfolio-accent);
+}
+
+.site-navbar-links.is-collapsed {
+  opacity: 0;
+  transform: translateX(10px);
+  visibility: hidden;
+  pointer-events: none;
+}
+
+.site-navbar-toggle {
+  display: grid;
+  width: 38px;
+  height: 38px;
+  flex: 0 0 auto;
+  place-items: center;
+  padding: 0;
+  border: 0;
+  color: #080808;
+  background: transparent;
+  cursor: pointer;
+}
+
+.site-navbar-toggle svg {
+  display: block;
+  width: 31px;
+  height: 31px;
+  transition: transform 220ms ease;
+}
+
+.site-navbar-toggle:hover svg {
+  transform: rotate(6deg);
+}
+
+@media (max-width: 600px) {
+  .site-navbar {
+    min-height: 64px;
+    gap: 16px;
+    padding-inline: 20px;
+  }
+
+  .site-navbar-links {
+    gap: 18px;
+  }
+
+  .site-navbar-links a {
+    font-size: 14px;
+  }
+
+  .site-navbar-toggle {
+    width: 32px;
+    height: 32px;
+  }
+
+  .site-navbar-toggle svg {
+    width: 27px;
+    height: 27px;
+  }
+}
+
+@media (max-width: 390px) {
+  .site-navbar {
+    gap: 10px;
+    padding-inline: 16px;
+  }
+
+  .site-navbar-links {
+    gap: 12px;
+  }
+
+  .site-navbar-links a {
+    font-size: 13px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .site-navbar,
+  .site-navbar-links,
+  .site-navbar-links a,
+  .site-navbar-toggle svg {
+    transition: none;
+  }
+}
